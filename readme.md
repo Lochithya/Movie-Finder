@@ -4,6 +4,8 @@ A clean, responsive, and modern web application that allows users to search for 
 The app displays detailed movie information including poster, plot, ratings, directors, actors, and more.  
 Additionally, it includes a **similar movies section**, hover effects, animations, and a smooth UI.
 
+live URL - https://movie-access.netlify.app/
+
 ---
 
 ## 🚀 Features
