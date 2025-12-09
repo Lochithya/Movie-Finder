@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Finder</title>
+    <link rel="stylesheet" href="movie.css">
+    <script src="movie.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>MOVIE FINDER</h1>
+
+        <div class="search-box">
+            <input id="searchInput" type="text" placeholder="Search for a movie...">
+            <button id="searchButton" onclick="searchMovie()">Search</button>
+        </div>
+
+        <p id="message" class="message"></p>
+
+        <!-- MOVIE CARD -->
+        <div id="movieCard" class="movie-card hide">
+            <img id="poster" class="poster" alt="Poster">
+
+            <div class="movie-info">
+                <h2 id="title" class="title"></h2>
+                <p><strong>Year:</strong> <span id="year"></span></p>
+                <p><strong>Director:</strong> <span id="director"></span></p>
+                <p><strong>Language:</strong> <span id="language"></span></p>
+                <p><strong>Genre:</strong> <span id="genre"></span></p>
+                <p><strong>Runtime:</strong> <span id="runtime"></span></p>
+                <p><strong>Actors:</strong> <span id="actors"></span></p>
+
+                <p><strong>IMDB Rating:</strong> 
+                    <span id="rating"></span> ⭐
+                </p>
+
+                <p><strong>Plot:</strong></p>
+                <p id="plot"></p>
+            </div>
+        </div>
+
+        <!-- SIMILAR MOVIES -->
+        <h2 id="similarTitle" class="hide similar-heading">Similar Movies</h2>
+        <div id="similarMovies" class="similar-container hide"></div>
+
+    </div>
+</body>
+</html>
